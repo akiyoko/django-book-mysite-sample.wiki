@@ -27,6 +27,8 @@
 
 |ページ|該当箇所|誤|正|
 |:--|:--|:--|:--|
+|p.102|表 10.1 3段目|STATICFILES_DIR|STATICFILES_DIRS|
+|p.103|6行目|STATICFILES_DIR = [os.path.join(BASE_DIR, 'static')]|STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]|
 |p.108|30行目|「OPTIONS」にはデータベースに関するオプションの設定をすることができますが、ここにトランザクションの有効範囲についての設定をすることも可能です。|またここに、トランザクションの有効範囲についての設定をすることも可能です。|
 
 <br>
@@ -45,6 +47,8 @@
 
 |ページ|該当箇所|誤|正|
 |:--|:--|:--|:--|
+|p.102|表 10.1 3段目|STATICFILES_DIR|STATICFILES_DIRS|
+|p.103|6行目|STATICFILES_DIR = [os.path.join(BASE_DIR, 'static')]|STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]|
 |p.108|30行目|「OPTIONS」にはデータベースに関するオプションの設定をすることができますが、ここにトランザクションの有効範囲についての設定をすることも可能です。|またここに、トランザクションの有効範囲についての設定をすることも可能です。|
 
 <br>
