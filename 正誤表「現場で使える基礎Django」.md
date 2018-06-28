@@ -57,6 +57,25 @@
 |ページ|該当箇所|誤|正|
 |:--|:--|:--|:--|
 |p.47|リスト 6.6 のキャプション|本章で利用するモデルクラスの例（accounts/models.py）|本章で利用するモデルクラスの例（shop/models.py）|
+|p.54|14〜16行目|>>> user.username = 'admin'|>>> user.username = 'root'|
+
+#### ※ p.54 の 14〜16行目（誤）
+```
+>>> user = User.objects.get(username='admin')
+>>> user.username = 'admin'
+>>> user.save()
+```
+#### ※ p.54 の 14〜16行目（正）
+```
+>>> user = User.objects.get(username='admin')
+>>> user.username = 'root'
+>>> user.save()
+```
+
+<br>
+
+|ページ|該当箇所|誤|正|
+|:--|:--|:--|:--|
 |p.56|22行目|（<アプリケーション名> + '_' + <モデルクラス名>）|（<アプリケーション名> + '.' + <モデルクラス名>）|
 
 <br>
