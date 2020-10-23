@@ -25,6 +25,49 @@
 
 <br>
 
+### 第5章： ビュー（View）
+
+|ページ|該当箇所|誤|正|
+|:--|:--|:--|:--|
+|p.40|リスト5.6|下記参照|下記参照|
+|p.41|リスト5.8|下記参照|下記参照|
+
+#### ※ p.40　リスト5.6（誤）
+```
+urlpatterns = [
+    ...
+    path(r'^$', TemplateView.as_view(template_name='index.html'), name='index'),
+    ...
+]
+```
+#### ※ p.40　リスト5.6（正）
+```
+urlpatterns = [
+    ...
+    path('', TemplateView.as_view(template_name='index.html'), name='index'),
+    ...
+]
+```
+
+#### ※ p.41　リスト5.8（誤）
+```
+urlpatterns = [
+    ...
+    path(r'^$', RedirectView.as_view(url='/accounts/login/'), name='index'),
+    ...
+]
+```
+#### ※ p.41　リスト5.8（正）
+```
+urlpatterns = [
+    ...
+    path('', RedirectView.as_view(url='/accounts/login/'), name='index'),
+    ...
+]
+```
+
+<br>
+
 ### 第6章： モデル(Model)
 
 |ページ|該当箇所|誤|正|
@@ -53,3 +96,22 @@ def clean(self):
 ```
 
 <br>
+
+### 第13章： 管理サイト（Django Admin）
+
+|ページ|該当箇所|誤|正|
+|:--|:--|:--|:--|
+|p.138|リスト13.1|下記参照|下記参照|
+
+#### ※ p.138　リスト13.1（誤）
+```
+urlpatterns = [
+    path(r'^admin/', admin.site.urls),
+]
+```
+#### ※ p.138　リスト13.1（正）
+```
+urlpatterns = [
+    path('admin/', admin.site.urls),
+]
+```
